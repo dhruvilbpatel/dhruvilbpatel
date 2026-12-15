@@ -76,34 +76,6 @@ pip install haltwatch
 
 ---
 
-## 💼 Experience
-
-| Role | Where | When |
-| --- | --- | --- |
-| **Senior AI/ML Engineer** | WebChipArmor, Vadodara | Apr 2024 – now |
-| **Data Scientist** | Odysseus Solutions, Vadodara | 2020 – 2024 |
-| **Sr. Android Developer / Project Manager** | Codeblaze Technologies | 2017 – 2020 |
-| **Sr. Android Developer / Team Lead** | Webmyne Systems | 2014 – 2017 |
-| **Android Developer** | Geekyways, Taxsmart Technologies | 2012 – 2014 |
-
-<details>
-<summary><b>Highlights</b></summary>
-
-<br>
-
-- **LLM cost and latency:** cut LLM cost and improved p95 latency with semantic and response caching in front of model calls.
-- **Evals as a standard:** standardised LLM evaluation (retrieval quality, groundedness, toxicity) across projects, wired into tracing so regressions show up before release.
-- **Multi-tenant document QA on AWS:** S3 + Glue ingestion with tenant-level access via Lake Formation, OpenSearch / pgvector retrieval, Step Functions orchestration, Cognito auth, Terraform and SageMaker CI/CD.
-- **Support knowledge-base assistant:** a production RAG assistant with a feedback loop and eval harness that deflected support tickets.
-- **Demand forecasting:** a monitored time-series pipeline and planning dashboards that made booking forecasts more stable for operations.
-- **Leadership:** 8 years leading engineers through planning, design and code reviews, and mentoring.
-
-</details>
-
-🎓 B.E., Information Technology, Sardar Patel University (2011)
-
----
-
 <div align="center">
 
 **Open to Senior AI Engineer and LLM platform roles.** &nbsp;Say hi at [hello.dhruvil@gmail.com](mailto:hello.dhruvil@gmail.com).
